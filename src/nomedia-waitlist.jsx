@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { CheckCircle } from "lucide-react";
 
 // ─── CONFIG ───────────────────────────────────────────────────────────────────
-const WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbxv7csMCOry6p8TCndWN1Ag6cFlHN4KADbTvIgzNfy6JvZruTA_SRsb57_s1abldjZ7/exec";
+const WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbyYUVURWchNlUFgPRo5gsCY-Sd9zuLrWFg7E-ru7rlZoYCf23D4m6TG2xnNqmVciL3h/exec";
 const MAX_SPOTS = 150;
 
 // ─── PALETTE (da Clevera) ─────────────────────────────────────────────────────
